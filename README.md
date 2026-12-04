@@ -6,7 +6,7 @@
     <td>
       <samp>
         <a href="https://github.com/zacharytamas/spindle-runtime">spindle-runtime</a> — TypeScript runtime for the Standard Agent Specification (Effect v4, Node/Bun)<br />
-        <a href="https://github.com/zacharytamas/splint">splint</a> — rule-aware Biome diagnostic hydration CLI backed by CodeGraph for coding agents
+        <a href="https://github.com/zacharytamas/splint">splint</a> — rule-aware linter diagnostic hydration CLI (Biome &amp; Oxlint) backed by CodeGraph for coding agents
       </samp>
     </td>
   </tr>
